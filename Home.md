@@ -2,10 +2,10 @@
 
 ## Research Embedding
 
-##Intended Goals
+## Intended Goals
 
-##Current State
+## Current State
 
-##Future Work and Ideas
+## Future Work and Ideas
 
-##Research Documentation
+## Research Documentation
