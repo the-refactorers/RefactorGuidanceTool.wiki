@@ -13,6 +13,11 @@ It should give the student the idea, as if a teacher is looking over the shoulde
 
 ## Current State
 
+## Used model explained
+
+## Design
+
+
 ## Future Work and Ideas
 
 ## Research Documentation
