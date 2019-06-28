@@ -2,7 +2,7 @@
 
 ## Research Embedding
 
-## Intended Goals
+## Intended Goals of Refactor Guidance Tool
 
 ## Current State
 
