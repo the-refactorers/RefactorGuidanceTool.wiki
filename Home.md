@@ -22,3 +22,5 @@ It should give the student the idea, as if a teacher is looking over the shoulde
 
 ## Research Documentation
 Relevant documentation related to the research topic can be found [here](https://www.hilberink.link/s/wjv7lDjJMPOGgrY)
+
+https://gitter.im/javaparser/javaparser
