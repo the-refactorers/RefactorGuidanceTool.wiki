@@ -1,6 +1,6 @@
 # Welcome to the RefactorGuidanceTool wiki!
 
-## Research Embedding
+## Embedding of Research
 
 ## Intended Goals of Refactor Guidance Tool
 How to make students acqainted with the proces of refactoring, by providing them:
